@@ -9,7 +9,7 @@ public class Reserva {
     private ArrayList<DetalleReserva> detalles;
 
     public Reserva() {
-        contadorReservas++;
+        //contadorReservas++;
         this.idReserva = contadorReservas;
         detalles = new ArrayList<>();
     }
